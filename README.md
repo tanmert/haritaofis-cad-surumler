@@ -1,8 +1,8 @@
 # HaritaOfis CAD
 
-Harita ve kadastro büroları için Windows masaüstü CAD programı. Ölçü noktalarından çizime, parsel ve imar işlemlerinden arazi modeline, nokta bulutundan kazı ve şev tasarımına kadar günlük işleri tek projede toplar.
+Harita ve kadastro büroları için Windows masaüstü CAD programı. Ölçü noktalarından çizime, parsel ve imar işlemlerinden arazi modeline, nokta bulutundan kazı ve şev tasarımına, yol projesine kadar günlük işleri tek projede toplar.
 
-![HaritaOfis CAD ana penceresi](ekran/genel.png)
+![HaritaOfis CAD ana penceresi: InfraX yol projesi, eş yükselti eğrileri üzerinde şevli kotlu plan](ekran/genel.png)
 
 ## Son sürümü indir
 
@@ -38,12 +38,34 @@ Sürüm notları ve eski sürümler için [Sürümler](https://github.com/tanmer
   - Kademeli şev ve palye, dolgu şevi, eğimli taban ve iksa / istinat duvarı tanımlanır; şev şeması canlı görünür.
   - Kazı kesit editörü, haritada önizleme, kazı planı ve şev kazık noktaları.
   - Kazı-dolgu hacmi, kotlar arası hacim (ör. kaya kotunun altı ayrı), raporlar ve 3B görünüm.
+- **InfraX (yol projesi):**
+  - Karayolu Tasarım El Kitabı 2022 kriterleri: yol sınıfı, arazi ve tasarım hızına göre parametreler; her değer kaynağıyla gösterilir.
+  - Some tabanlı yatay tasarım (yarıçap ve klotoid), düşey tasarım (parabolik kurp, K değeri), dever ve genişletme; ölçüt denetimi anlık çalışır.
+  - Bileşenli enkesit şablonları, kesit gezgini, verev kesit; kübaj, Brückner ve taşıma, kırmızı kot önerisi.
+  - Aplikasyon cetvelleri (Excel, PDF), enkesit ve boykesit paftaları, yol yüzeyi, şevli kotlu plan, LandXML ve ölçüm cihazına aktarım.
+  - Duvarlar, kutu menfez, hendek ve otokorkuluk denetimi, eşdüzey kavşak, koridor analizi, güzergah sürümleri.
 - **Hesap:**
   - COGO hesapları.
   - Koordinat dönüşümleri (TUREF ve ED50 TM dilimleri).
   - Projeksiyon tanımı.
 
 ## Ekran görüntüleri
+
+**InfraX yatay tasarım:** Some tablosunda yarıçap ve klotoid boyu girilir; teğet boyu, dever ve genişletme hesaplanır, eksen çizime yazılır.
+
+![InfraX yatay tasarım](ekran/infrax-yatay.png)
+
+**InfraX düşey tasarım:** Arazi boykesiti üzerinde kırmızı çizgi; kurp boyu kriterden gelir, en büyük yarma ve dolgu gösterilir.
+
+![InfraX düşey tasarım](ekran/infrax-dusey.png)
+
+**Kesit gezgini:** Kurptaki kesitte dever ve genişletme, şevler, kazı ve dolgu alanları.
+
+![InfraX kesit gezgini](ekran/infrax-kesit.png)
+
+**Koridor analizi:** Azami eğimi aşmayan aday eksenler ve karşılaştırma tablosu; seçilen aday güzergah olur.
+
+![InfraX koridor analizi](ekran/infrax-koridor.png)
 
 **İmar:** Parseller, parsel tablosu ve yanılma sınırı denetimi.
 
@@ -73,6 +95,6 @@ Sürüm notları ve eski sürümler için [Sürümler](https://github.com/tanmer
 - Kurulum dosyası dijital olarak imzalı değildir. Windows SmartScreen uyarı verirse "Ek bilgi" ▸ "Yine de çalıştır" ile devam edin.
 - Yeni sürüm ilk açıldığında "Yenilikler" penceresi o sürümde nelerin değiştiğini kısaca gösterir.
 
-Program hesap ve çizimde yardımcıdır. Tescile konu belgeler yetkili mühendisin kontrolüyle hazırlanır.
+Program hesap ve çizimde yardımcıdır. Tescile konu belgeler yetkili mühendisin kontrolüyle hazırlanır. InfraX'in kriter seti taranmış el kitabından sayısallaştırılmıştır; yol projesi çıktıları taslaktır ve sorumlu mühendis kontrolü gerektirir.
 
 Bu depoda yalnız kurulum dosyaları bulunur, kaynak kod yoktur.
