@@ -20,7 +20,7 @@ Sürüm notları ve eski sürümler için [Sürümler](https://github.com/tanmer
 - **İmar:**
   - Parsel üretme.
   - İfraz, tevhit, terk, ihdas ve cins değişikliği.
-  -  18. madde uygulaması.
+  -  3194 Sy. kanunun 18. madde uygulaması.
   - Belge ve raporlar.
 - **Parsel denetimi:** Parsel tablosunda yanılma sınırı denetimi yapılır.
 - **Arazi modeli:**
